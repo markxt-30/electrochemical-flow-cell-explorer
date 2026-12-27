@@ -1,0 +1,300 @@
+{
+  "source": "Compiled CFD study · pp. 372–410 and 622–642 · fine mesh · water, nominal 20 °C · 0.5 mL/min · p_out = 0 Pa gauge · no slip",
+  "history": [
+    [
+      "Full core Δp",
+      "Pa",
+      "0.3509433",
+      "0.3608461"
+    ],
+    [
+      "B–C Δp",
+      "Pa",
+      "0.130480",
+      "0.130510"
+    ],
+    [
+      "Mean WE shear",
+      "Pa",
+      "0.0042833",
+      "0.0042833"
+    ],
+    [
+      "WE shear CV",
+      "%",
+      "2.713",
+      "2.754"
+    ],
+    [
+      "Near-WE speed CV",
+      "%",
+      "2.807",
+      "2.845"
+    ],
+    [
+      "Mid-height speed CV",
+      "%",
+      "2.862",
+      "2.881"
+    ],
+    [
+      "Low-shear WE",
+      "mm²",
+      "0",
+      "0"
+    ]
+  ],
+  "layouts": [
+    [
+      "W01",
+      "Downstream band",
+      "Core layouts"
+    ],
+    [
+      "W02",
+      "Upstream band",
+      "Core layouts"
+    ],
+    [
+      "W03",
+      "Single sidewall",
+      "Core layouts"
+    ],
+    [
+      "W04",
+      "Twin sidewalls",
+      "Core layouts"
+    ],
+    [
+      "W05",
+      "Paired floor bands",
+      "Core layouts"
+    ],
+    [
+      "W06",
+      "Paired roof bands",
+      "Core layouts"
+    ],
+    [
+      "W07",
+      "Port insert",
+      "Core layouts"
+    ],
+    [
+      "W08",
+      "Straight extension",
+      "Core layouts"
+    ],
+    [
+      "W09A",
+      "Twin tees",
+      "Port adapters"
+    ],
+    [
+      "W09B",
+      "Tee + swept foil",
+      "Port adapters"
+    ],
+    [
+      "W10A",
+      "Direct floor pair",
+      "Port adapters"
+    ],
+    [
+      "W10B",
+      "Flush adapter pair",
+      "Port adapters"
+    ],
+    [
+      "W10C",
+      "Roof return",
+      "Port adapters"
+    ],
+    [
+      "W11A",
+      "Circular sleeve",
+      "Port adapters"
+    ],
+    [
+      "W11B",
+      "Rectangular liner",
+      "Port adapters"
+    ],
+    [
+      "W12",
+      "Integral pockets",
+      "Compartments"
+    ],
+    [
+      "W13A",
+      "Bay · flush plate",
+      "Compartments"
+    ],
+    [
+      "W13B",
+      "Bay · immersed rod",
+      "Compartments"
+    ],
+    [
+      "W13C",
+      "Bay · blank control",
+      "Compartments"
+    ],
+    [
+      "W14",
+      "Four sectors",
+      "Peripheral & optical"
+    ],
+    [
+      "W15",
+      "Conventional probes",
+      "Compartments"
+    ],
+    [
+      "W16",
+      "Local salt bridge",
+      "Remote & sensing"
+    ],
+    [
+      "W17",
+      "Remote feed tank",
+      "Remote & sensing"
+    ],
+    [
+      "W18",
+      "Divided return",
+      "Compartments"
+    ],
+    [
+      "W19",
+      "Conductive pane",
+      "Peripheral & optical"
+    ],
+    [
+      "W20",
+      "Near-edge sensing",
+      "Remote & sensing"
+    ]
+  ],
+  "drawings": [
+    {
+      "id": "CH-R1",
+      "analyticVolume": 215.141592764,
+      "shearCV": "25.848",
+      "speedCV": "25.893",
+      "fullDP": "0.9846492"
+    },
+    {
+      "id": "CH-R2",
+      "analyticVolume": 212.566371055,
+      "shearCV": "25.817",
+      "speedCV": "25.863",
+      "fullDP": "0.9847319"
+    },
+    {
+      "id": "CH-RECT",
+      "analyticVolume": 216,
+      "shearCV": "13.340",
+      "speedCV": "13.387",
+      "fullDP": "1.0087360"
+    },
+    {
+      "id": "CH-RECT-R1",
+      "analyticVolume": 215.141592764,
+      "shearCV": "13.346",
+      "speedCV": "13.397",
+      "fullDP": "1.0088142"
+    },
+    {
+      "id": "CH-RECT-R2",
+      "analyticVolume": 212.566371055,
+      "shearCV": "13.367",
+      "speedCV": "13.425",
+      "fullDP": "1.0088098"
+    },
+    {
+      "id": "CH-RECT-R5",
+      "analyticVolume": 194.539816166,
+      "shearCV": "14.640",
+      "speedCV": "14.710",
+      "fullDP": "1.0143164"
+    },
+    {
+      "id": "CH-CIRC",
+      "analyticVolume": 216.024296624,
+      "shearCV": "19.701",
+      "speedCV": "19.725",
+      "fullDP": "1.0094692"
+    },
+    {
+      "id": "COMB-TAP-2",
+      "analyticVolume": 244.5,
+      "shearCV": "5.985",
+      "speedCV": "6.068",
+      "fullDP": "1.056491"
+    },
+    {
+      "id": "COMB-CUR-2",
+      "analyticVolume": 244.5,
+      "shearCV": "6.233",
+      "speedCV": "6.299",
+      "fullDP": "1.069833"
+    },
+    {
+      "id": "COMB-TAP-4",
+      "analyticVolume": 273,
+      "shearCV": "3.393",
+      "speedCV": "3.474",
+      "fullDP": "1.114997"
+    },
+    {
+      "id": "COMB-CUR-4",
+      "analyticVolume": 273,
+      "shearCV": "3.404",
+      "speedCV": "3.512",
+      "fullDP": "1.145732"
+    },
+    {
+      "id": "COMB-TAP-2-FL",
+      "analyticVolume": 236.5,
+      "shearCV": "5.979",
+      "speedCV": "6.067",
+      "fullDP": "0.761300"
+    },
+    {
+      "id": "COMB-CUR-2-FL",
+      "analyticVolume": 236.5,
+      "shearCV": "6.209",
+      "speedCV": "6.271",
+      "fullDP": "0.774253"
+    },
+    {
+      "id": "COMB-TAP-4-FL",
+      "analyticVolume": 257,
+      "shearCV": "3.403",
+      "speedCV": "3.449",
+      "fullDP": "0.524088"
+    },
+    {
+      "id": "COMB-CUR-4-FL",
+      "analyticVolume": 257,
+      "shearCV": "3.400",
+      "speedCV": "3.491",
+      "fullDP": "0.555212"
+    },
+    {
+      "id": "COMB-TAP-4-FL-4mm_Inlet",
+      "analyticVolume": 269,
+      "shearCV": "2.713",
+      "speedCV": "2.807",
+      "fullDP": "0.3509433"
+    },
+    {
+      "id": "COMB-CUR-4-FL-W4",
+      "analyticVolume": 269,
+      "shearCV": "2.754",
+      "speedCV": "2.845",
+      "fullDP": "0.3608461"
+    }
+  ]
+}

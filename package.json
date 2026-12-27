@@ -1,0 +1,26 @@
+{
+  "name": "electrochemical-flow-cell-explorer",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Offline and static WebGL companion for an NTNU electrochemical flow cell design study",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs",
+    "test": "node tests/geometry.mjs && node tests/drawings.mjs && node tests/release.mjs",
+    "test:browser": "node tests/browser.cjs",
+    "test:live": "node tests/browser.cjs --live",
+    "check": "npm run build && npm test && npm run test:browser"
+  },
+  "dependencies": {
+    "lucide": "0.468.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.11",
+    "playwright": "1.62.1"
+  }
+}

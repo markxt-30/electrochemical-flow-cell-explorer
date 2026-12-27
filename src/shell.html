@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Electrochemical Flow Cell Explorer · R3</title><link rel="icon" href="data:,"><style>/*STYLE*/</style></head>
+<body><header><div class="brand"><div id="mark"><i data-lucide="layers-3"></i></div><div>Flow cell <span> / </span> <strong>Explorer</strong></div></div>
+<div class="seg parent"><button id="reference">Reference designs</button><button id="explore">Exploratory design</button></div><div class="controls">
+<button id="compare"><i data-lucide="columns-2"></i>Compare</button><button id="export" class="primary"><i data-lucide="download"></i>Export<i data-lucide="chevron-down"></i></button></div></header>
+<main><section id="stage">
+<div class="switcher seg"><button id="core">Electrodes</button><button id="built">Assembly</button><button id="exp">Exploded</button></div>
+<div id="bar" class="bar"><button id="layers" title="Component visibility"><i data-lucide="layers"></i></button><button id="ghost" title="Transparent housing"><i data-lucide="blend"></i></button><button id="cut" title="Section plane"><i data-lucide="slice"></i></button><button id="measure" title="Dimensions in mm"><i data-lucide="ruler"></i></button><button id="labels" title="Callouts"><i data-lucide="tags"></i></button><button id="eye" title="Optical envelope"><i data-lucide="scan-eye"></i></button><button id="fit" title="Fit to view"><i data-lucide="maximize"></i></button></div>
+<div id="panes"></div>
+<div id="camera" class="seg"><button data-view="iso" title="Isometric"><i data-lucide="box"></i>Iso</button><button data-view="top">Top</button><button data-view="side">Side</button><button data-view="front">Front</button><button id="proj">Ortho</button></div>
+<div id="hint">Drag to orbit &nbsp; · &nbsp; Scroll to zoom &nbsp; · &nbsp; Right drag to pan</div>
+<div id="layersMenu" class="pop" hidden></div><div id="cutMenu" class="pop" hidden><b>Section plane</b><div class="row"><select id="plane"><option value="y">Y · Longitudinal</option><option value="x">X · Transverse</option><option value="z">Z · Plan</option></select><button id="flip" title="Flip half"><i data-lucide="arrow-left-right"></i></button></div><label class="row">Cut at <output id="at"></output></label><input id="offset" type="range" step=".05"><button id="closeCut">Clear section</button></div>
+</section>
+<aside>
+<div class="row"><h2 id="heading">Reference designs</h2><button id="reset" title="Reset selected design"><i data-lucide="rotate-ccw"></i>Reset</button></div>
+<div id="choices"></div><div id="validity" role="status"></div>
+<div id="params"></div>
+<div class="sections"><button id="refsec">RE section</button><button id="blank">CE section</button><button id="longsec">Axial</button></div>
+<p id="note"></p><div id="metrics"></div>
+<details id="readout"><summary>Dimensions &amp; fit <small>mm</small></summary><div id="packing"></div></details>
+<details id="inspect"><summary>Component</summary><div class="row" id="picked"></div><p id="info"></p></details>
+<details><summary>Model assumptions</summary><p>Reconstructed from W4 dimensions and checked against Inventor DXFs. Curved transitions use 48 chords. Core height is drawn at true scale. Distances run to the nearest exposed WE point from the junction centre or closest CE surface.</p><p>Hardware, compression, isolation, pressure rating and objective clearance require specification. Optical guide shows the vertical WE projection. Cross sections clip the display only. W17 is symbolic. W18 excludes secondary liquid from its connected total.</p><p>R3 stores variants in this tab. Export parameters before closing. Import creates a new ID.</p></details>
+<input hidden type="file" id="loadFile" accept=".json,application/json">
+</aside></main>
+<footer><div><span class="ok"></span><span id="parentname"></span></div><div id="foot"></div></footer>
+<div class="pop" id="exportMenu" hidden><b>Export design A</b><button id="step">STEP · Locked fluid core</button><button id="png">PNG · Current view</button><button id="glb">GLB · Visible parts</button><button id="json">JSON · Save parameters</button><small id="exportnote"></small></div>
+<div id="toast" hidden></div><script>/*APP*/</script></body></html>

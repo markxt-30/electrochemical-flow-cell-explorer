@@ -1,0 +1,86 @@
+{
+  "TAP": {
+    "file": "TAP-W4-fluid.step",
+    "sha256": "229ac3c7c6a3bd63ad3df315a7f53b11e728923da0947e9fbff746630503d574"
+  },
+  "CUR": {
+    "file": "CUR-W4-fluid.step",
+    "sha256": "5318b313e3888de7d200aefca2e09477eabe524b988de7b51420207ae9a2a183"
+  },
+  "X01": {
+    "file": "X01-liquid.step",
+    "sha256": "ec37b7971077ad4a4b3df1fbb130d132463ecd6e83ec5d916e11fbe7a2d1cfbe"
+  },
+  "X02": {
+    "file": "X02-liquid.step",
+    "sha256": "3b46ad87b211883ba61b80e4c8b5975998a92904cd7f3d5f01bdca77b03b0459"
+  },
+  "X03": {
+    "file": "X03-liquid.step",
+    "sha256": "9f017896148342549fd3f63e6a13ecfd71198f9553b7681eb0ddb05332c62a9a"
+  },
+  "X04": {
+    "file": "X04-liquid.step",
+    "sha256": "5b3f82f1954680d0a96ca9022eb3209440d82389561fb7a7d2b1f8d2523f055e"
+  },
+  "CH-R1": {
+    "file": "CH-R1-native.step",
+    "sha256": "5107cc82b7efed089bb6287c1bbaf3ec575561eeede48269846640cd16bc6d95"
+  },
+  "CH-R2": {
+    "file": "CH-R2-native.step",
+    "sha256": "51c8ab8defb724561965aba3b477e87950a8e4d27527e9c07eba1cb66016f1d2"
+  },
+  "CH-RECT": {
+    "file": "CH-RECT-native.step",
+    "sha256": "7e99848aa44c6c14b1b12e46dd340622559e430cbd0549f6602677d6367d4e6a"
+  },
+  "CH-RECT-R1": {
+    "file": "CH-RECT-R1-native.step",
+    "sha256": "d1cb42f6bf03b8e6a945a2240a92f6d854466c9e36d8c9fa42e46aef1b829950"
+  },
+  "CH-RECT-R2": {
+    "file": "CH-RECT-R2-native.step",
+    "sha256": "52729e37fb93574761fe051211d7a577a7d7ff397ecaa8fe12667289c60042f5"
+  },
+  "CH-RECT-R5": {
+    "file": "CH-RECT-R5-native.step",
+    "sha256": "1df6fda93070a4d06abcc13f6cbd57223b3e0bcde0de50152c2ffda49d2076e6"
+  },
+  "CH-CIRC": {
+    "file": "CH-CIRC-native.step",
+    "sha256": "d84ece623b197d66a77ccea80dd1ca1ce3d8a03e7e8929b9d9ca51f5799e2c17"
+  },
+  "COMB-TAP-2": {
+    "file": "COMB-TAP-2-native.step",
+    "sha256": "aded2dee3fd2495065caa6f5996452dec7d80797c16445076bccd51f59d8659b"
+  },
+  "COMB-CUR-2": {
+    "file": "COMB-CUR-2-native.step",
+    "sha256": "0bdf07f124ad67c40e3d8efa49e9f5370b7aa68a9605914f45dc63b63b7acd89"
+  },
+  "COMB-TAP-4": {
+    "file": "COMB-TAP-4-native.step",
+    "sha256": "3a48af15a26d3597af772427f3dc00fd0a9b778db055daa45e1b992c154b185b"
+  },
+  "COMB-CUR-4": {
+    "file": "COMB-CUR-4-native.step",
+    "sha256": "0e840c1bc865eaf12e4025842056c72a646478ce254099a3ea35b6b584da1080"
+  },
+  "COMB-TAP-2-FL": {
+    "file": "COMB-TAP-2-FL-native.step",
+    "sha256": "b77be576576094cdd499b68cd351ba91be766bcb7b4b4ea16ba111066fb80d3e"
+  },
+  "COMB-CUR-2-FL": {
+    "file": "COMB-CUR-2-FL-native.step",
+    "sha256": "59b4b5668ea8607d40a5c928ca97281ad9cbe823827e9c6a5b92657bf8a7e365"
+  },
+  "COMB-TAP-4-FL": {
+    "file": "COMB-TAP-4-FL-native.step",
+    "sha256": "ea67694f0aa70905c66255b977495928ce1b4945c1c7340065bbb66a84f0b4c2"
+  },
+  "COMB-CUR-4-FL": {
+    "file": "COMB-CUR-4-FL-native.step",
+    "sha256": "9543c830fce34f86aaebf8ce065710f9315f219d1e6ab6f3367e2e444daa45df"
+  }
+}
